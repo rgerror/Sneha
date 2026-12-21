@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe5ed">
+  <title>তোমার জন্য ছোট্ট একটি চমক ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <audio id="bgMusic" loop></audio>
+  <main class="app">
+    <header class="top"><span>♡ শুধু তোমার জন্য ♡</span><button id="musicBtn" class="music-btn" aria-label="গান চালু বা বন্ধ করো">♫ গান</button></header>
+
+    <section class="screen active" id="welcome">
+      <div class="tiny">কেউ একজন শুধু তোমার জন্য এটি বানিয়েছে...</div>
+      <div class="glow-heart">♥</div>
+      <p class="eyebrow">আমার হৃদয়ের ছোট্ট উপহার</p>
+      <h1>এই যে, প্রিয়তমা!</h1>
+      <p class="sub">তোমার জন্য একটি ছোট্ট চমক অপেক্ষা করছে।</p>
+      <button class="primary" data-next="gift">তোমার চমকটি খুলে দেখো <span>♡</span></button>
+      <div class="hint">শুধু তোমার জন্য, অনেক ভালোবাসায় তৈরি</div>
+    </section>
+
+    <section class="screen" id="gift">
+      <p class="eyebrow">আমার সবচেয়ে প্রিয় মানুষের জন্য উপহার</p>
+      <h2>একটু উপহার, আর অনেকখানি ভালোবাসা</h2>
+      <button class="gift-wrap" id="giftBox" aria-label="Open gift"><span class="ribbon-v"></span><span class="ribbon-h"></span><span class="bow">🎀</span><span class="gift-emoji">🎁</span></button>
+      <p class="sub">উপহারটি খুলতে এখানে টোকা দাও</p>
+      <button class="text-btn" data-next="flowers">এগিয়ে চলো →</button>
+    </section>
+
+    <section class="screen" id="flowers">
+      <p class="eyebrow">যার ছোঁয়ায় জীবন সুন্দর হয়ে ওঠে</p>
+      <h2>প্রতিটি ফুলেই তোমার কথা মনে পড়ে</h2>
+      <div class="flower-field"><span>🌷</span><span>🌸</span><span>🌹</span><span>🌼</span><span>🌷</span><span>🌺</span><span>🌸</span></div>
+      <p class="sub">পারলে তোমাকে ফুলে ভরা একটা বাগান উপহার দিতাম।</p>
+      <button class="primary" data-next="memories">কিছু স্মৃতির পাতায় <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="memories">
+      <p class="eyebrow">আমার সবচেয়ে প্রিয় মুহূর্তগুলো</p>
+      <h2>ছোট ছোট স্মৃতি, গভীর অনুভূতি</h2>
+      <p class="sub">তোমাদের পছন্দের ছবিগুলো <b>photos</b> ফোল্ডারে রাখো।</p>
+      <div class="gallery" id="gallery">
+        <div class="photo-placeholder">📷<small>তোমাদের ছবি ১</small></div>
+        <div class="photo-placeholder">📷<small>তোমাদের ছবি ২</small></div>
+        <div class="photo-placeholder">📷<small>তোমাদের ছবি ৩</small></div>
+        <div class="photo-placeholder">📷<small>তোমাদের ছবি ৪</small></div>
+      </div>
+      <button class="primary" data-next="letter">আরও একটি কথা... <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="letter">
+      <p class="eyebrow">হৃদয়ের গভীর থেকে একটি বার্তা</p>
+      <h2>সবসময় শুধু তোমার জন্য</h2>
+      <button class="envelope" id="envelope" aria-label="চিঠি খোলো"><span>♥</span><i></i></button>
+      <p class="sub">চিঠিটি পড়তে খামের ওপর টোকা দাও</p>
+      <article class="letter-card" id="letterCard">
+        <div class="letter-top">আমার সবচেয়ে প্রিয় মানুষটির জন্য ♡</div>
+        <p id="letterText">কীভাবে বোঝাব জানি না, তবে তুমি আমার সাধারণ দিনগুলোও অসাধারণ করে তোলো। তোমার হাসি আমার সবচেয়ে প্রিয় দৃশ্য। তোমার খুশি আমার কাছে ভীষণ গুরুত্বপূর্ণ। তোমার সঙ্গে কাটানো প্রতিটি ছোট্ট মুহূর্ত আমি সারাজীবন স্মৃতি করে রাখতে চাই।</p>
+        <p class="sign">চিরকাল তোমারই, <span id="senderInline">তোমাকে ভালোবাসে এমন একজন</span> ♡</p>
+      </article>
+      <button class="primary" data-next="voice">একটু শোনো <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="voice">
+      <p class="eyebrow">আমার হৃদয়ের একটুকরো অনুভূতি</p>
+      <h2>আমার কণ্ঠে, শুধু তোমার জন্য</h2>
+      <div class="audio-card"><div class="audio-icon">🎧</div><p>প্রিয় মানুষের কণ্ঠে কিছু শোনার অনুভূতিই আলাদা...</p><audio id="voicePlayer" controls></audio><small>তোমার রেকর্ডিংটি <b>voice</b> ফোল্ডারে <b>note.mp3</b> নামে রাখো।</small></div>
+      <button class="primary" data-next="final">শেষ চমকটি দেখো <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="final-heart">💗</div>
+      <p class="eyebrow">আর সবশেষে...</p>
+      <h1>আজও তুমি।<br>আগামীতেও তুমি।</h1>
+      <p class="sub">যত পাতাই লিখি না কেন, আমার সবচেয়ে প্রিয় গল্প হয়ে থাকবে আমাদের গল্পটাই।</p>
+      <div class="forever">♡ তুমিই আমার আজ, তুমিই আমার আগামীর প্রতিটি দিন ♡</div>
+      <button class="primary" id="restart">আবার শুরু থেকে দেখো ↺</button>
+    </section>
+
+    <footer>অনেক <span>♥</span> আর একটু জাদু দিয়ে তৈরি</footer>
+  </main>
+  <script src="script.js"></script>
+</body></html>
